@@ -170,11 +170,3 @@ my-finance-system/
 | 월별 그래프 x축에 `Jan 1, Jan 29…` 같은 엉뚱한 날짜 표시 | `"2026-01"` 문자열을 Plotly가 날짜로 자동 해석 | `fig.update_xaxes(type="category")`로 축 형식을 명시 |
 | 저장해도 반영 안 된 것처럼 보임 | 완료 메시지가 페이지 맨 위에만 표시됨 | 스크롤 위치와 상관없이 보이는 `st.toast`로 피드백 보강 |
 
----
-
-## 🔭 개선 계획
-
-- [ ] 영구 저장소(SQLite) 연결로 새로고침 후에도 데이터 유지
-- [ ] `finance.py` 단위 테스트(pytest) 추가
-- [ ] Streamlit Community Cloud 배포
-- [ ] 예산 대비 지출 알림, 카테고리 자동 분류
